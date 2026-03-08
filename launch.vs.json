@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "OtoDecks.exe (OtoDecks_artefacts\\Debug\\OtoDecks.exe)",
+      "name": "OtoDecks.exe (OtoDecks_artefacts\\Debug\\OtoDecks.exe)"
+    }
+  ]
+}
